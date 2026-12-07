@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=210&section=header&text=Daniel%20Al%20Kabbout&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Software%20Engineer%20%C2%B7%20C%23%20%2F%20.NET&descSize=18&descAlignY=56&animation=fadeIn" alt="Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=210&section=header&text=Daniel%20Al%20Kabbout&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Software%20Engineer%20%26%20Technical%20Lead%20%C2%B7%20C%23%20%2F%20.NET&descSize=18&descAlignY=56&animation=fadeIn" alt="Header"/>
 
 <div align="center">
 
@@ -40,7 +40,7 @@ My work: Azure OpenAI insights and JWT-secured ASP.NET Core REST APIs for an AI-
 
 ```ts
 const daniel = {
-  role: "AI Software Engineer (C#/.NET)",
+  role: "AI Software Engineer & Technical Lead (C#/.NET)",
   leads: "3 developers @ SoftFlow Group",
   ai: ["Azure OpenAI", "Copilot Studio",
        "AI Foundry", "RAG", "PyTorch"],
